@@ -15,3 +15,5 @@ free options, check out [YouTube](https://www.youtube.com/results?search_query=i
 (millions of views) or this one ([from MIT](https://www.youtube.com/watch?v=EH6vE97qIP4)).
 
 [How to Get Into Ethereum, Crypto, and Web3 as a Developer](https://www.freecodecamp.org/news/breaking-into-ethereum-crypto-web3-as-a-developer/)
+
+A great blog for crypto and web3 related by [future a16z](https://future.a16z.com)
