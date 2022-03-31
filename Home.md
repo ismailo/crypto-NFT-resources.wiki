@@ -17,3 +17,40 @@ free options, check out [YouTube](https://www.youtube.com/results?search_query=i
 [How to Get Into Ethereum, Crypto, and Web3 as a Developer](https://www.freecodecamp.org/news/breaking-into-ethereum-crypto-web3-as-a-developer/)
 
 A great blog for crypto and web3 related by [future a16z](https://future.a16z.com)
+
+
+Why decentralization matters (Chris Dixon, a16z)
+https://lnkd.in/gr8yKUv6
+
+Own the internet: A bull case for Ethereum (Packy McCormick, Not Boring)
+https://lnkd.in/gUEd3ScQ
+
+Bitcoin becomes the flag of technology (Balaji S., Coinbase)
+https://lnkd.in/gxYcdURe
+
+DAOs: Absorbing the internet (Mario Gabriele, The Generalist)
+https://lnkd.in/gV3avHCm
+
+Trading the metagame (Cobie)
+https://lnkd.in/gi98X8gS
+
+New internet logic (John Palmer)
+https://lnkd.in/gfHCga5u
+
+Which blockchain will builders choose? (Aakash Gupta, Affirm)
+https://lnkd.in/gEUgqQHX
+
+Web2 vs web3 (Ethereum Foundation)
+https://lnkd.in/g6NWxBAR
+
+Curious beginner’s guide to crypto (Peter Yang, Reddit, Inc.)
+https://lnkd.in/gDwsKhQK
+
+Crypto’s consumer era (Kinjal)
+https://lnkd.in/gSnYnw_d
+
+NFTs 101 - Why NFTs are a generational innovation (Ben Yu, Curious Addys' Trading Club)
+https://lnkd.in/gYWwZsy5
+
+Crypto’s business model is familiar, what isn’t is who benefits (Jesse Walden, Variant)
+https://lnkd.in/gQm3mTvx
